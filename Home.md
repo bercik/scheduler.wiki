@@ -1,6 +1,6 @@
 Witaj na stronie projektu scheduler!
 
-Znajdziesz tutaj: <br />
+Znajdziesz tutaj:
 
 1. [Wizja](https://github.com/bercik/scheduler/wiki/Wizja)
 2. [Opis szczegółowy](https://github.com/bercik/scheduler/wiki/Opis-szczeg%C3%B3%C5%82owy)
