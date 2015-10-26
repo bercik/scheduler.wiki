@@ -1,0 +1,5 @@
+Rozwinięcie projektu : <br />
+W późniejszym czasie, po pierwszym okresie wdrożeniowym i zebraniu informacji z środowiska użytkowników , przewiduje się złączenie systemu  z siecią wydziałową. Pobór informacji z systemu „unitime” , który umożliwi uzupełnianie rozkładu zajęć automatycznie . Wymagane będą jedyne podstawowe dane użytkownika : grupa, rok kierunek.
+Kolejnym krokiem jest połączenie środowiska prowadzących zajęcia z studentami. Celem tego jest możliwość spersonalizowania każdego dnia z uwzględnieniem zajęć odwołanych, przesuniętych itp. 
+Wersja do tego momentu będzie łączyć się poprzez sieć wydziałową. Po okresie próbnym i konserwacyjnym lat 3, przewidywane jest rozszerzenie działaności na cały kampus. Rozszerzenie to  będzie się również łączyć, z możliwością otrzymywania informacji o sutedenckich wydarzeniach . 
+Ostatecznym celem , jest utworzenie uniwersalnej aplikacji , możliwej do użytkowania poprzez najróżniejsze środowiska. Jednakże głównym odbiorcą jest uczelnia .
