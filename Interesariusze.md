@@ -3,6 +3,6 @@ Interesariuszami naszego projektu są:
 * **Władze uczelni**-tani i wydajny system ułatwiajacy komunikacje pomiedzy studentami a pracownikami uczelni.
 * **Deweloperzy UniTime**
 * **Deweloperzy aplikacji**-uzyskanie jak najwiekszego zysku oraz rozpowszechnienie programu na jak największą skalę,uzywanie znanych im technologii,uzyskanie zaliczenia z przedmiotu.
-*** Prowadzący przedmiot-**otrzymanie projektu w terminie oraz spełnienie wszystkich wymagań.
+* ** Prowadzący przedmiot-**otrzymanie projektu w terminie oraz spełnienie wszystkich wymagań.
 
 
