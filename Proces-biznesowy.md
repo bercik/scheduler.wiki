@@ -1,0 +1,2 @@
+Obecnie studenci oraz prowadzący zajecia muszą sami generować swój plan, wybierajac odpowiednie zajęcia z planu wygenerowanego w UniTime. <br />
+Dzięki naszej aplikacji mogą w szybki sposób stworzyć swój plan, który bedzie dostępny na różnych urzadzeniach. Dodatkowo dzięki mozliwosci komunikacji o odwołanych zajeciach studenci zawsze zostaną powiadomieni. Od teraz nie muszą sprawdzać za każdym razem maila.
