@@ -1,5 +1,7 @@
 Witaj na stronie projektu scheduler!
 
+Jest to aplikacja pozwalająca **efektywnie** zarzadzać planem zajęć skierowana do studentów i uczniów. Umozliwia **szybkie** wygenerowanie planu w postaci tabeli. Dzięki naszemu programowi Twoje życie stanie się o wiele **przyjemniejsze**, a w dodatku jest całkowicie za **darmo**.
+
 Znajdziesz tutaj:
 
 1. [Wizja](https://github.com/bercik/scheduler/wiki/Wizja)
