@@ -1,4 +1,4 @@
 Interesariuszami naszego projektu są:
-* Studenci/uczniowie/prowadzący zajecia-prosty,intuicyjny interfejs,generowanie czytelnego planu w postaci np. obrazka w popularnym formacie, dostępnośc na wiele urządzeń i synchronizacja danych pomiedzy nimi, mozliwość wysyłania i otrzymywania komunikatów o odwołanych zajeciach.
-* Władze uczelni-tani i wydajny system ułatwiajacy komunikacje pomiedzy studentami a pracownikami uczelni.
-* Deweloperzy UniTime-
+* **Studenci/uczniowie/prowadzący zajecia**-prosty,intuicyjny interfejs,generowanie czytelnego planu w postaci np. obrazka w popularnym formacie, dostępnośc na wiele urządzeń i synchronizacja danych pomiedzy nimi, mozliwość wysyłania i otrzymywania komunikatów o odwołanych zajeciach.
+* **Władze uczelni**-tani i wydajny system ułatwiajacy komunikacje pomiedzy studentami a pracownikami uczelni.
+* **Deweloperzy UniTime**-
