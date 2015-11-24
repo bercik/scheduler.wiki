@@ -9,3 +9,4 @@ Znajdziesz tutaj:
 3. [Rozwinięcie projektu](https://github.com/bercik/scheduler/wiki/Rozwini%C4%99cie-projektu)
 4. [Kontakt] (https://github.com/bercik/scheduler/wiki/Kontakt)
 5. [Interesariusze] (https://github.com/bercik/scheduler/wiki/Interesariusze)
+6. [Proces biznesowy] (https://github.com/bercik/scheduler/wiki/Proces-biznesowy)
