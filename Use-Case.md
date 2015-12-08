@@ -17,12 +17,12 @@ Poziom : podfunkcji
 Cel: Dodanie przedmiotu do bazy przedmiotów danego użytkownika, w celu
 umożliwienia informacji z nim związanych .
 
-Cele użytkowników :
+Cele użytkowników : 
 
-\*Student: prosty szybki sposób dodanie informacji  o przedmiocie na
+* Student: prosty szybki sposób dodanie informacji  o przedmiocie na
 który uczęszcza.
 
-\*Student: posiadanie aktualnych informacji
+* Student: posiadanie aktualnych informacji
 
 Warunki początkowe :
 
