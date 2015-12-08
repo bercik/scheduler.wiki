@@ -162,10 +162,8 @@ Poziom : podfunkcji
 Cel: Edycja wcześniej dodanego przedmioty, w celu uaktualnienia danych  
 
 Cele użytkowników :
-
-*Student: usunięcie przedmiotu z listy oraz informacji z nim związanych 
-
-*Student: posiadanie aktualnych informacji
+* Student: usunięcie przedmiotu z listy oraz informacji z nim związanych 
+* Student: posiadanie aktualnych informacji
 
 Warunki początkowe :
 * Uruchomiona aplikacja
@@ -187,19 +185,19 @@ Wyzwalacz:
 * Użytkownik zaznacza z listy znajdującej sie po lewej stronie  przedmiot który chce usunąć  a następnie  akcję : Usuń przedmiot w dowolnym momencie przypadku użycia 
 
 Podstawowy przebieg :
-uruchomiony system wyświetla listę przedmiotów 
-użytkownik wybiera z listy przedmiotów, przedmiot który chce usunąć
-użytkownik wybiera akcję :  Usuń  przedmiot 
-System :
- wyświetla okno zapytania : Czy na pewno usunąć przedmiot
-użytkownik wybiera akcję  
-tak
-nie
-     c. system powraca do okna głównego 
+1. uruchomiony system wyświetla listę przedmiotów 
+2. użytkownik wybiera z listy przedmiotów, przedmiot który chce usunąć
+3. użytkownik wybiera akcję :  Usuń  przedmiot 
+4. System :
+  a. wyświetla okno zapytania : Czy na pewno usunąć przedmiot
+  b. użytkownik wybiera akcję  
+    * tak
+    * nie
+  c. system powraca do okna głównego 
 
-     Przebieg alternatywny 
-	4.b.A - system usuwa dany przedmiot z listy przedmiotów
+Przebieg alternatywny :
+* 4.b.A - system usuwa dany przedmiot z listy przedmiotów
 dalszy przebieg według podstawowego scenariusza
-	4.b.B - system nie usuwa przemiotu z listy przedmiotów 
+* 4.b.B - system nie usuwa przemiotu z listy przedmiotów 
 dalszy przebieg według scenariusza głównego 
  
