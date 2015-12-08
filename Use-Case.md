@@ -46,53 +46,78 @@ Wyzwalacz:
 
 Podstawowy przebieg :
 
-* uruchomiony system umożliwia wybranie akcji : Dodaj przedmiot
+1. uruchomiony system umożliwia wybranie akcji : Dodaj przedmiot
 
-* użytkownik wypełnia formularz, który pojawia się po wybraniu akcji: Dodaj przedmiot
+2. użytkownik wypełnia formularz, który pojawia się po wybraniu akcji: Dodaj przedmiot
 
-* użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
-System stwierdza że :
+3. użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
 
-  * godzina startu równa jest godzinie zakończenia zajęć 
+4. System stwierdza że :
 
-  * system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
+  a. godzina startu równa jest godzinie zakończenia zajęć 
 
-      5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
+  b. system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
+
+5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
 Przebieg alternatywny 
 
-	4.a - system wyświetla informacje o niepoprawnie wprowadzonych danych
+  a.
+    * system wyświetla informacje o niepoprawnie wprowadzonych danych
 
-aplikacja umożliwia ponowne dodanie informacji
+    * aplikacja umożliwia ponowne dodanie informacji
 
-dalszy przebieg według głównego scenariusza 
+    * dalszy przebieg według głównego scenariusza 
 
 
-2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.
-Nazwa : Edytuj przedmiot 
+**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
+**Nazwa : Edytuj przedmiot **
+
 Identyfikator : UC002
+
 Opis: Użytkownik chce edytować wcześniej dodany przedmiot 
-Aktorzy : Użytkownik  ( Student)
+
+Aktorzy : Użytkownik  (Student)
+
 Poziom : podfunkcji
+
 Cel: Edycja wcześniej dodanego przedmioty, w celu uaktualnienia danych  
+
 Cele użytkowników :
-*Student: prosty szybki sposób edycji  informacji  o przedmiocie na który uczęszcza. 
-*Student: posiadanie aktualnych informacji
+
+* Student: prosty szybki sposób edycji  informacji  o przedmiocie na który uczęszcza. 
+
+* Student: posiadanie aktualnych informacji
+
 Warunki początkowe :
-	Uruchomiona aplikacja
-	Przedmiot już dodany do bazy danych 
-	Informacja zewnętrzna ( pochodzenie : uczelnia ) o zmianie dotyczącej przedmiotu
+
+* Uruchomiona aplikacja
+
+* Przedmiot już dodany do bazy danych 
+
+* Informacja zewnętrzna ( pochodzenie : uczelnia ) o zmianie dotyczącej przedmiotu
 	 
 Warunki końcowe :
-	Poprawnie zaktualizowana baza danych 
+
+* Poprawnie zaktualizowana baza danych 
+
 Założenia:
-Program dysponuje odpowiednio skonstruowaną bazą danych
-Program posiada informacje o danym przedmiocie 
-Program umożliwia dodanie nowych rekordów do bazy 	
+
+* Program dysponuje odpowiednio skonstruowaną bazą danych
+
+* Program posiada informacje o danym przedmiocie 
+
+* Program umożliwia dodanie nowych rekordów do bazy 	
+
 Częstotliwość:
-	Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+
+* Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+
 Wyzwalacz:
-	Użytkownik zaznacza z listy znajdującej sie po lewej stronie  przedmiot który chce edytować a następnie  akcję edytuj w dowolnym momencie przypadku użycia 
+
+* Użytkownik zaznacza z listy znajdującej sie po lewej stronie  przedmiot który chce edytować a następnie  akcję edytuj w dowolnym momencie przypadku użycia 
+
 Podstawowy przebieg :
+
 uruchomiony system umożliwia wybranie akcji : Edytuj przedmiot 
 użytkownik wybiera z listy przedmiotów, przedmiot który chce edytować 
 użytkownik wybiera kację :edytuj przedmiot 
