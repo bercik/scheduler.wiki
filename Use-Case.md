@@ -53,9 +53,9 @@ Podstawowy przebieg :
 * użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
 System stwierdza że :
 
-* godzina startu równa jest godzinie zakończenia zajęć 
+  * godzina startu równa jest godzinie zakończenia zajęć 
 
-* system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
+  * system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
 
       5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
 Przebieg alternatywny 
