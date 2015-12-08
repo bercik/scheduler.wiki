@@ -71,7 +71,7 @@ Przebieg alternatywny:
   * dalszy przebieg według głównego scenariusza 
 
 
-** 2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych. **
+**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
 
 Nazwa : Edytuj przedmiot
 
