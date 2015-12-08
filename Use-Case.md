@@ -59,18 +59,21 @@ Podstawowy przebieg :
   b. system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
 
 5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
+
 Przebieg alternatywny 
 
-  a.
-    * system wyświetla informacje o niepoprawnie wprowadzonych danych
+4.a
 
-    * aplikacja umożliwia ponowne dodanie informacji
+* system wyświetla informacje o niepoprawnie wprowadzonych danych
 
-    * dalszy przebieg według głównego scenariusza 
+* aplikacja umożliwia ponowne dodanie informacji
+
+* dalszy przebieg według głównego scenariusza 
 
 
-**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
-**Nazwa : Edytuj przedmiot **
+**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych. **
+
+Nazwa : Edytuj przedmiot
 
 Identyfikator : UC002
 
@@ -118,18 +121,27 @@ Wyzwalacz:
 
 Podstawowy przebieg :
 
-uruchomiony system umożliwia wybranie akcji : Edytuj przedmiot 
-użytkownik wybiera z listy przedmiotów, przedmiot który chce edytować 
-użytkownik wybiera kację :edytuj przedmiot 
-użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący 
-System stwierdza że :
-godzina startu równa jest godzinie zakończenia zajęć 
-system poprawnie edytuje przedmiot , przedmiot wyświetla się na liście przedmiotów 
-      6.  Użytkownik anuluje akcje :Edytuj przedmiot wybierając “x” w prawym górnym rogu 
+1. uruchomiony system umożliwia wybranie akcji : Edytuj przedmiot 
+
+2. użytkownik wybiera z listy przedmiotów, przedmiot który chce edytować 
+
+3. użytkownik wybiera kację :edytuj przedmiot 
+
+4. użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący 
+
+5. System stwierdza że :
+
+  a. godzina startu równa jest godzinie zakończenia zajęć 
+
+  b. system poprawnie edytuje przedmiot , przedmiot wyświetla się na liście przedmiotów 
+
+6.  Użytkownik anuluje akcje :Edytuj przedmiot wybierając “x” w prawym górnym rogu 
+
 Przebieg alternatywny 
-	4.a - system wyświetla informacje o niepoprawnie wprowadzonych danych
-aplikacja umożliwia ponowne dodanie informacji
-dalszy przebieg według głównego scenariusza 
+4.a 
+* system wyświetla informacje o niepoprawnie wprowadzonych danych
+* aplikacja umożliwia ponowne dodanie informacji
+* dalszy przebieg według głównego scenariusza 
 
 
 
