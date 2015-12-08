@@ -1,5 +1,3 @@
-USE CASES.
-
 ​1.  Dodaj przedmiot - opcja podstawowa aplikacji , służy do dodania do
 bazy danych nowego przedmiotu oraz informacji z nich związanych, system
 korzysta z tych informacji przy wyświetlaniu danych. Brak dodania
