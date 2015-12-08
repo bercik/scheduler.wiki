@@ -184,15 +184,24 @@ Częstotliwość:
 Wyzwalacz:
 * Użytkownik zaznacza z listy znajdującej sie po lewej stronie  przedmiot który chce usunąć  a następnie  akcję : Usuń przedmiot w dowolnym momencie przypadku użycia 
 
-Podstawowy przebieg :
+Podstawowy przebieg:
+
 1. uruchomiony system wyświetla listę przedmiotów 
+
 2. użytkownik wybiera z listy przedmiotów, przedmiot który chce usunąć
+
 3. użytkownik wybiera akcję :  Usuń  przedmiot 
+
 4. System :
+
   a. wyświetla okno zapytania : Czy na pewno usunąć przedmiot
+
   b. użytkownik wybiera akcję  
+
     * tak
+
     * nie
+
   c. system powraca do okna głównego 
 
 Przebieg alternatywny:
