@@ -27,10 +27,8 @@ który uczęszcza.
 Warunki początkowe : 
 
 * Uruchomiona aplikacja
-
 * Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
 przedmiocie
-
 * Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
 na który należy uczęszczać
 
