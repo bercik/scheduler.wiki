@@ -79,6 +79,8 @@ danych
 
 **​2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
 
+
+
 Nazwa : Edytuj przedmiot
 
 Identyfikator : UC002
