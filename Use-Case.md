@@ -78,8 +78,8 @@ danych
 -   dalszy przebieg według głównego scenariusza
 
 **​2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
-
-
+<br/>
+<br/>
 
 Nazwa : Edytuj przedmiot
 
