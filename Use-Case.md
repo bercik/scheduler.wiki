@@ -24,8 +24,7 @@ który uczęszcza.
 
 * Student: posiadanie aktualnych informacji
 
-Warunki początkowe : 
-
+Warunki początkowe :
 * Uruchomiona aplikacja
 * Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
 przedmiocie
