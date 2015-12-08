@@ -24,7 +24,7 @@ który uczęszcza.
 
 * Student: posiadanie aktualnych informacji
 
-Warunki początkowe :
+Warunki początkowe : 
 
 * Uruchomiona aplikacja
 
@@ -34,7 +34,7 @@ przedmiocie
 * Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
 na który należy uczęszczać
 
-Warunki końcowe :
+Warunki końcowe : 
 
 * Informacja poprawnie dodana do bazy
 
