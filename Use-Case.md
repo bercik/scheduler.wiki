@@ -195,9 +195,10 @@ Podstawowy przebieg :
     * nie
   c. system powraca do okna głównego 
 
-Przebieg alternatywny :
+Przebieg alternatywny:
+
 * 4.b.A - system usuwa dany przedmiot z listy przedmiotów
 dalszy przebieg według podstawowego scenariusza
+
 * 4.b.B - system nie usuwa przemiotu z listy przedmiotów 
 dalszy przebieg według scenariusza głównego 
- 
