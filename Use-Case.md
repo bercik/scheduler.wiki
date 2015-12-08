@@ -287,8 +287,8 @@ dalszy przebieg według głównego scenariusza \
 \
 \
 \
-3. Usuń przedmiot - umożliwia usunięcie istniejących danych z bazy ,
-skutkuje usunięciem wszelkich informacji bezpowrotnie \
+**3. Usuń przedmiot - umożliwia usunięcie istniejących danych z bazy ,**
+**skutkuje usunięciem wszelkich informacji bezpowrotnie \**
 Nazwa : Usun przedmiot \
 Identyfikator : UC003\
 Opis: Użytkownik chce usunąć wcześniej dodany przedmiot \
