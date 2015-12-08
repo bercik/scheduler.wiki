@@ -10,3 +10,4 @@ Znajdziesz tutaj:
 4. [Kontakt] (https://github.com/bercik/scheduler/wiki/Kontakt)
 5. [Interesariusze] (https://github.com/bercik/scheduler/wiki/Interesariusze)
 6. [Proces biznesowy] (https://github.com/bercik/scheduler/wiki/Proces-biznesowy)
+7. [Use Case] (https://github.com/bercik/scheduler/wiki/Use-Case)
