@@ -72,7 +72,7 @@ Przebieg alternatywny:
 
 <br/><br/>
 
-**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
+#### **2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
 
 Nazwa : Edytuj przedmiot
 
@@ -150,7 +150,7 @@ Przebieg alternatywny:
 
 <br/><br/>
 
-**3. Usuń przedmiot - umożliwia usunięcie istniejących danych z bazy , skutkuje usunięciem wszelkich informacji bezpowrotnie**
+#### **3. Usuń przedmiot - umożliwia usunięcie istniejących danych z bazy , skutkuje usunięciem wszelkich informacji bezpowrotnie**
 
 Nazwa : Usun przedmiot 
 
