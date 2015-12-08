@@ -70,6 +70,7 @@ Przebieg alternatywny:
 
   * dalszy przebieg według głównego scenariusza 
 
+<br/><br/>
 
 **2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych.**
 
@@ -146,6 +147,8 @@ Przebieg alternatywny:
 * aplikacja umożliwia ponowne dodanie informacji
 
 * dalszy przebieg według głównego scenariusza 
+
+<br/><br/>
 
 **3. Usuń przedmiot - umożliwia usunięcie istniejących danych z bazy , skutkuje usunięciem wszelkich informacji bezpowrotnie**
 
