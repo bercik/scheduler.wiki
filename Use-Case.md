@@ -1,39 +1,69 @@
 **1.  Dodaj przedmiot - opcja podstawowa aplikacji , służy do dodania do bazy danych nowego przedmiotu oraz informacji z nich związanych, system korzysta z tych informacji przy wyświetlaniu danych. Brak dodania jakiegokolwiek przedmiotu skutuje brakiem możliwości edycji bądź usunięcia przedmiotów. Wyświetla się pusty plan zajęć**
 
 Nazwa : Dodaj przedmiot
+
 Identyfikator : UC001 
+
 Opis: Użytkownik dodaje przedmiot do bazy .
-Aktorzy : Użytkownik  ( Student)
+
+Aktorzy : Użytkownik  (Student)
+
 Poziom : podfunkcji
+
 Cel: Dodanie przedmiotu do bazy przedmiotów danego użytkownika, w celu umożliwienia informacji z nim związanych . 
+
 Cele użytkowników :
-*Student: prosty szybki sposób dodanie informacji  o przedmiocie na który uczęszcza. 
-*Student: posiadanie aktualnych informacji
+
+* Student: prosty szybki sposób dodanie informacji  o przedmiocie na który uczęszcza. 
+
+* Student: posiadanie aktualnych informacji
+
 Warunki początkowe :
+
 	Uruchomiona aplikacja
+
 	Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym przedmiocie
+
 	Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie, na który należy uczęszczać
+
 Warunki końcowe :
+
 	Informacja poprawnie dodana do bazy 
+
 Założenia:
+
 Program dysponuje odpowiednio skonstruowaną bazą danych
+
 Program umożliwia dodanie nowych rekordów do bazy 	
+
 Częstotliwość:
+
 	Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+
 Wyzwalacz:
+
 	Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie przypadku użycia.
+
 Podstawowy przebieg :
+
 uruchomiony system umożliwia wybranie akcji : Dodaj przedmiot
+
 użytkownik wypełnia formularz, który pojawia się po wybraniu akcji: Dodaj przedmiot
+
 użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
 System stwierdza że :
+
 godzina startu równa jest godzinie zakończenia zajęć 
+
 system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
 
       5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
 Przebieg alternatywny 
+
 	4.a - system wyświetla informacje o niepoprawnie wprowadzonych danych
+
 aplikacja umożliwia ponowne dodanie informacji
+
 dalszy przebieg według głównego scenariusza 
 
 
