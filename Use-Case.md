@@ -20,42 +20,42 @@ Cele użytkowników :
 
 Warunki początkowe :
 
-	Uruchomiona aplikacja
+* Uruchomiona aplikacja
 
-	Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym przedmiocie
+* Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym przedmiocie
 
-	Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie, na który należy uczęszczać
+* Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie, na który należy uczęszczać
 
 Warunki końcowe :
 
-	Informacja poprawnie dodana do bazy 
+* Informacja poprawnie dodana do bazy 
 
 Założenia:
 
-Program dysponuje odpowiednio skonstruowaną bazą danych
+* Program dysponuje odpowiednio skonstruowaną bazą danych
 
-Program umożliwia dodanie nowych rekordów do bazy 	
+* Program umożliwia dodanie nowych rekordów do bazy 	
 
 Częstotliwość:
 
-	Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+* Kilkakrotnie w okresie semestru ( 4-5 m-cy )
 
 Wyzwalacz:
 
-	Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie przypadku użycia.
+* Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie przypadku użycia.
 
 Podstawowy przebieg :
 
-uruchomiony system umożliwia wybranie akcji : Dodaj przedmiot
+* uruchomiony system umożliwia wybranie akcji : Dodaj przedmiot
 
-użytkownik wypełnia formularz, który pojawia się po wybraniu akcji: Dodaj przedmiot
+* użytkownik wypełnia formularz, który pojawia się po wybraniu akcji: Dodaj przedmiot
 
-użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
+* użytkownik wypełnia informacje :godzina startu zajęć, godzina zakończenia zajęć , dzień, sala, prowadzący
 System stwierdza że :
 
-godzina startu równa jest godzinie zakończenia zajęć 
+* godzina startu równa jest godzinie zakończenia zajęć 
 
-system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
+* system poprawnie dodaje przedmiot , przedmiot wyświetla się na liście przedmiotów 
 
       5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
 Przebieg alternatywny 
