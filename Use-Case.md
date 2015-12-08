@@ -26,17 +26,17 @@ który uczęszcza.
 
 Warunki początkowe :
 
-*        Uruchomiona aplikacja
+* Uruchomiona aplikacja
 
-*        Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
+* Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
 przedmiocie
 
-*        Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
+* Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
 na który należy uczęszczać
 
 Warunki końcowe :
 
-*        Informacja poprawnie dodana do bazy
+* Informacja poprawnie dodana do bazy
 
 Założenia:
 
@@ -46,11 +46,11 @@ Założenia:
 
 Częstotliwość:
 
-*        Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+* Kilkakrotnie w okresie semestru ( 4-5 m-cy )
 
 Wyzwalacz:
 
-*        Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie
+* Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie
 przypadku użycia.
 
 Podstawowy przebieg :
