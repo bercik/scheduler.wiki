@@ -10,7 +10,7 @@ Identyfikator : UC001
 
 Opis: Użytkownik dodaje przedmiot do bazy .
 
-Aktorzy : Użytkownik  ( Student)
+Aktorzy : Użytkownik  (Student)
 
 Poziom : podfunkcji
 
@@ -26,31 +26,31 @@ który uczęszcza.
 
 Warunki początkowe :
 
-        Uruchomiona aplikacja
+*        Uruchomiona aplikacja
 
-        Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
+*        Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
 przedmiocie
 
-        Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
+*        Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
 na który należy uczęszczać
 
 Warunki końcowe :
 
-        Informacja poprawnie dodana do bazy
+*        Informacja poprawnie dodana do bazy
 
 Założenia:
 
-Program dysponuje odpowiednio skonstruowaną bazą danych
+* Program dysponuje odpowiednio skonstruowaną bazą danych
 
-Program umożliwia dodanie nowych rekordów do bazy         
+* Program umożliwia dodanie nowych rekordów do bazy         
 
 Częstotliwość:
 
-        Kilkakrotnie w okresie semestru ( 4-5 m-cy )
+*        Kilkakrotnie w okresie semestru ( 4-5 m-cy )
 
 Wyzwalacz:
 
-        Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie
+*        Użytkownik wybiera akcję: Dodaj przedmiot w dowolnym momencie
 przypadku użycia.
 
 Podstawowy przebieg :
