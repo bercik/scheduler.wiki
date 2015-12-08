@@ -17,18 +17,20 @@ Poziom : podfunkcji
 Cel: Dodanie przedmiotu do bazy przedmiotów danego użytkownika, w celu
 umożliwienia informacji z nim związanych .
 
-Cele użytkowników : 
+Cele użytkowników: 
 
 * Student: prosty szybki sposób dodanie informacji  o przedmiocie na
 który uczęszcza.
 
 * Student: posiadanie aktualnych informacji
 
-Warunki początkowe : 
+Warunki początkowe: 
 
 * Uruchomiona aplikacja
+
 * Informacja zewnętrzna (pochodzenie : uczelnia )   o istniejącym
 przedmiocie
+
 * Informacja zewnętrzna ( pochodzenie: uczelnia ) o przedmiocie,
 na który należy uczęszczać
 
@@ -42,7 +44,7 @@ Założenia:
 
 * Program umożliwia dodanie nowych rekordów do bazy         
 
-Częstotliwość:
+Częstotliwość: 
 
 * Kilkakrotnie w okresie semestru ( 4-5 m-cy )
 
