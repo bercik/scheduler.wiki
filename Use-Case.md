@@ -60,18 +60,18 @@ Podstawowy przebieg :
 
 5. Użytkownik anuluje akcje : Dodaj przedmiot wybierając “x” w prawym górnym rogu 
 
-Przebieg alternatywny 
+Przebieg alternatywny:
 
-4.a
+  4.a
 
-* system wyświetla informacje o niepoprawnie wprowadzonych danych
+  * system wyświetla informacje o niepoprawnie wprowadzonych danych
 
-* aplikacja umożliwia ponowne dodanie informacji
+  * aplikacja umożliwia ponowne dodanie informacji
 
-* dalszy przebieg według głównego scenariusza 
+  * dalszy przebieg według głównego scenariusza 
 
 
-**2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych. **
+** 2. Edytuj przedmiot : akcja umożliwiająca zmianę istniejących danych. **
 
 Nazwa : Edytuj przedmiot
 
